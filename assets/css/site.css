@@ -1097,3 +1097,22 @@ body.menu-open .mnav{opacity:1;visibility:visible;}
 /* five services: let the last card span the row; location block without photo */
 .aw-svc-g>.aw-svc:last-child:nth-child(odd){grid-column:1/-1;}
 .aw-loc:not(:has(.aw-loc-p)){grid-template-columns:minmax(0,560px);}
+
+/* new biohacking services: card art (no photos) */
+.svc-art{background:#F6EEE3!important;}
+.svc-red{background:radial-gradient(48% 70% at 72% 42%,#FF6B4A 0%,rgba(232,73,42,.55) 38%,rgba(232,73,42,0) 72%),radial-gradient(40% 60% at 22% 70%,rgba(176,48,42,.35),rgba(176,48,42,0) 70%),linear-gradient(160deg,#FFF3EC,#F6DCCF)!important;}
+.svc-h2{background:radial-gradient(52% 72% at 70% 40%,#BFE3EF 0%,rgba(191,227,239,0) 70%),radial-gradient(40% 55% at 24% 72%,rgba(169,129,58,.22),rgba(169,129,58,0) 70%),linear-gradient(160deg,#F7FAFB,#E7F0F2)!important;}
+.svc-h2 span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:1;
+  font-family:var(--f-display);font-size:clamp(4rem,9vw,6.5rem);font-weight:600;color:rgba(60,110,128,.55);letter-spacing:-.02em;}
+/* molecular hydrogen cycle diagram */
+.h2-cyc{border:1px solid var(--line);border-radius:var(--r-l);background:#FFFFFF;padding:22px;}
+.h2-cyc svg{width:100%;max-width:440px;height:auto;display:block;margin:0 auto;}
+.cyc-ring{fill:none;stroke:rgba(28,25,21,.08);stroke-width:1;}
+.cyc-arc{fill:none;stroke:#A9813A;stroke-width:1.6;stroke-linecap:round;}
+.cyc-node{fill:#FFFFFF;stroke:#A9813A;stroke-width:1.5;}
+.cyc-num{font-family:var(--f-display);font-size:22px;font-weight:600;fill:#87652A;text-anchor:middle;dominant-baseline:central;}
+.cyc-h{font-family:var(--f-display);font-size:62px;font-weight:600;fill:#1C1915;text-anchor:middle;dominant-baseline:central;}
+.cyc-s{font-family:var(--f-body);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;fill:#8A8075;text-anchor:middle;}
+.svc-h2 span small{font-size:.45em;position:relative;top:.42em;margin-left:.04em;}
+.cyc-sub{font-size:30px;}
+@media(min-width:861px){.aw-svc-g>.aw-svc:last-child:nth-child(odd) .aw-svc-m{aspect-ratio:auto;height:240px;}}
